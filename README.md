@@ -13,7 +13,7 @@ The letters G, D and G arrive one by one, text runs across the screen, and the p
 | `js/js.js` | Animations |
 | `js/luxy.js` | Parallax scrolling by [Mineo Okuda](https://github.com/min30327/luxy.js), MIT licensed |
 
-Plain HTML, CSS and JavaScript. Open `index.html` to run it. A workflow in `.github/` puts it on GitHub Pages.
+Plain HTML, CSS and JavaScript. Open `index.html` to run it. The live site runs on Vercel.
 
 ---
 
